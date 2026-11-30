@@ -1,0 +1,12 @@
+# Core (versions verified on Python 3.13 in the build sandbox: pandas 3.0, numpy 2.5, scikit-learn 1.9)
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+joblib>=1.3
+# Reporting
+reportlab>=4.0
+# Dashboard (st.plotly_chart/st.button `width="stretch"` needs Streamlit >= 1.50)
+streamlit>=1.50
+plotly>=5.20
+# Testing
+pytest>=8.0
